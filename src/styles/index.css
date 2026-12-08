@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-950: #040714;
+  --color-midnight-900: #070d1f;
+  --color-midnight-800: #0d1734;
+  --color-cyan-neon: #22d3ee;
+  --color-silver-metallic: #cbd5e1;
+  --color-gold-accent: #e5b95c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #040714;
+    color: #e2e8f0;
+    font-family:
+      'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(34, 211, 238, 0.25);
+    color: #f8fafc;
+  }
+}
+
+@keyframes skyline-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.skyline-grid-floor {
+  background-image:
+    linear-gradient(to right, rgba(34, 211, 238, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 211, 238, 0.12) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
